@@ -1,0 +1,21 @@
+{
+  "StaticUser": "Extraction",
+  "UpdatingInfo": "Extraction",
+  "DeleteInfo": "Extraction",
+  "AsstQuery": "Extraction",
+  "OpenDomainType": "Extraction",
+  "DateExtraction": "Extraction",
+
+  "SocialRelationship": "Reasoning",
+  "Ordering": "Reasoning",
+  "Arithmetic": "Reasoning",
+  "Comparison": "Reasoning",
+  "UserQA": "Reasoning",
+  "CalendarUnderstanding": "Reasoning",
+  "TemporalCommonsense": "Reasoning",
+  "TemporallyModifiedGeneralReasoning": "Reasoning",
+  "ComplexRelations": "Reasoning",
+  "OtherReasoning": "Reasoning",
+
+  "Abstention": "Abstention"
+}

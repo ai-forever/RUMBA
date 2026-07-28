@@ -1,0 +1,9 @@
+[submodule "memos/MemOS"]
+	path = memos/MemOS
+	url = https://github.com/MemTensor/MemOS.git
+[submodule "cortex"]
+	path = cortex
+	url = https://github.com/prem-research/cortex.git
+[submodule "graphiti"]
+	path = graphiti
+	url = https://github.com/getzep/graphiti.git
