@@ -165,3 +165,5 @@ evaluation/results/
 .litellm_cache/
 *logs.json*
 *.bak
+# Generated local evaluation dataset
+evaluation/data/review_hf/

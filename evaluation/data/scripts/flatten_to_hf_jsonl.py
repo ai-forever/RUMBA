@@ -6,7 +6,17 @@ import re
 from pathlib import Path
 from typing import Any
 
-from evaluation.run_experiments_add import load_data, conversation_to_payload
+def load_data(path):
+    with open(path, encoding="utf-8") as stream:
+        return json.load(stream)
+
+
+def conversation_to_payload(item, idx):
+    # Match ingestion user IDs without importing service clients or credentials.
+    conv = item["conversation"]
+    a, b = conv["speaker_a"], conv["speaker_b"]
+    user = a if "user" in a.lower() else b
+    return f"{user}_{idx}", None, item.get("sample_id", str(idx))
 
 
 def normalize_role(role: str) -> str:

@@ -11,6 +11,7 @@ english
 tags:
 qa, memory, rag
 """
+from pathlib import Path
 from aenum import extend_enum
 
 from lighteval.metrics.metrics_sample import JudgeLLM
@@ -241,7 +242,7 @@ extend_enum(Metrics, "rumba_metric", rumba_metric)
 memorybench_qa = LightevalTaskConfig(
     name="rumba",
     prompt_function=memorybench_prompt,
-    hf_repo="ai-forever/RUMBA",
+    hf_repo=str(Path(__file__).resolve().parents[2] / "data" / "review_hf"),
     hf_subset="en",
     hf_avail_splits=["test"],
     evaluation_splits=["test"],
