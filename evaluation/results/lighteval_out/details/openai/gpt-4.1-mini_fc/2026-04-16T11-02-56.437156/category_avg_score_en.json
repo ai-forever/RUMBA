@@ -1,0 +1,169 @@
+{
+  "summary": {
+    "total_n": 1543,
+    "weighted_avg": 0.62929358,
+    "macro_avg": 0.5729266
+  },
+  "rows": [
+    {
+      "category": "StaticUser, single, atemporal",
+      "n": 225,
+      "avg_llm-judge-accuracy": 0.81777778
+    },
+    {
+      "category": "StaticUser, multi, atemporal",
+      "n": 212,
+      "avg_llm-judge-accuracy": 0.46698113
+    },
+    {
+      "category": "DateExtraction, single, temporal",
+      "n": 178,
+      "avg_llm-judge-accuracy": 0.73033708
+    },
+    {
+      "category": "Abstention, single, atemporal",
+      "n": 154,
+      "avg_llm-judge-accuracy": 0.72727273
+    },
+    {
+      "category": "UpdatingInfo, single, atemporal",
+      "n": 106,
+      "avg_llm-judge-accuracy": 0.87735849
+    },
+    {
+      "category": "UpdatingInfo, multi, atemporal",
+      "n": 95,
+      "avg_llm-judge-accuracy": 0.64210526
+    },
+    {
+      "category": "DateExtraction, multi, temporal",
+      "n": 76,
+      "avg_llm-judge-accuracy": 0.48684211
+    },
+    {
+      "category": "DeleteInfo, single, atemporal",
+      "n": 49,
+      "avg_llm-judge-accuracy": 0.20408163
+    },
+    {
+      "category": "UserQA, single, atemporal",
+      "n": 47,
+      "avg_llm-judge-accuracy": 0.4893617
+    },
+    {
+      "category": "TemporallyModifiedGeneralReasoning, single, temporal",
+      "n": 45,
+      "avg_llm-judge-accuracy": 0.68888889
+    },
+    {
+      "category": "DeleteInfo, multi, atemporal",
+      "n": 39,
+      "avg_llm-judge-accuracy": 0.17948718
+    },
+    {
+      "category": "Arithmetic, multi, atemporal",
+      "n": 37,
+      "avg_llm-judge-accuracy": 0.56756757
+    },
+    {
+      "category": "AsstQuery, single, atemporal",
+      "n": 31,
+      "avg_llm-judge-accuracy": 0.80645161
+    },
+    {
+      "category": "TemporallyModifiedGeneralReasoning, multi, temporal",
+      "n": 31,
+      "avg_llm-judge-accuracy": 0.48387097
+    },
+    {
+      "category": "TemporalCommonsense, multi, temporal",
+      "n": 28,
+      "avg_llm-judge-accuracy": 0.35714286
+    },
+    {
+      "category": "OpenDomainType, single, atemporal",
+      "n": 25,
+      "avg_llm-judge-accuracy": 0.96
+    },
+    {
+      "category": "CalendarUnderstanding, single, temporal",
+      "n": 22,
+      "avg_llm-judge-accuracy": 0.59090909
+    },
+    {
+      "category": "AsstQuery, multi, atemporal",
+      "n": 22,
+      "avg_llm-judge-accuracy": 0.27272727
+    },
+    {
+      "category": "OpenDomainType, multi, atemporal",
+      "n": 21,
+      "avg_llm-judge-accuracy": 0.42857143
+    },
+    {
+      "category": "TemporalCommonsense, single, temporal",
+      "n": 15,
+      "avg_llm-judge-accuracy": 0.6
+    },
+    {
+      "category": "ComplexRelations, multi, temporal",
+      "n": 14,
+      "avg_llm-judge-accuracy": 0.28571429
+    },
+    {
+      "category": "Arithmetic, single, atemporal",
+      "n": 12,
+      "avg_llm-judge-accuracy": 0.75
+    },
+    {
+      "category": "SocialRelationship, single, atemporal",
+      "n": 11,
+      "avg_llm-judge-accuracy": 0.90909091
+    },
+    {
+      "category": "Comparison, single, atemporal",
+      "n": 9,
+      "avg_llm-judge-accuracy": 0.88888889
+    },
+    {
+      "category": "Ordering, single, atemporal",
+      "n": 9,
+      "avg_llm-judge-accuracy": 0.77777778
+    },
+    {
+      "category": "SocialRelationship, multi, atemporal",
+      "n": 9,
+      "avg_llm-judge-accuracy": 0.44444444
+    },
+    {
+      "category": "Ordering, multi, atemporal",
+      "n": 6,
+      "avg_llm-judge-accuracy": 0.16666667
+    },
+    {
+      "category": "CalendarUnderstanding, multi, temporal",
+      "n": 5,
+      "avg_llm-judge-accuracy": 0.4
+    },
+    {
+      "category": "Comparison, multi, atemporal",
+      "n": 3,
+      "avg_llm-judge-accuracy": 1.0
+    },
+    {
+      "category": "OtherReasoning, multi, atemporal",
+      "n": 3,
+      "avg_llm-judge-accuracy": 0.66666667
+    },
+    {
+      "category": "UserQA, multi, atemporal",
+      "n": 3,
+      "avg_llm-judge-accuracy": 0.66666667
+    },
+    {
+      "category": "ComplexRelations, single, temporal",
+      "n": 1,
+      "avg_llm-judge-accuracy": 0.0
+    }
+  ]
+}

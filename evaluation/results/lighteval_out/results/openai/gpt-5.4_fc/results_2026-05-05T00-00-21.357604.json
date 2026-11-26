@@ -1,0 +1,132 @@
+{
+  "config_general": {
+    "lighteval_sha": "?",
+    "num_fewshot_seeds": 1,
+    "max_samples": null,
+    "job_id": "0",
+    "start_time": 18593819.58372433,
+    "end_time": 18622728.56047981,
+    "total_evaluation_time_secondes": "28908.976755477488",
+    "model_config": {
+      "model_name": "openai/gpt-5.4_fc",
+      "generation_parameters": {
+        "num_blocks": null,
+        "block_size": null,
+        "early_stopping": null,
+        "repetition_penalty": null,
+        "frequency_penalty": null,
+        "length_penalty": null,
+        "presence_penalty": null,
+        "max_new_tokens": null,
+        "min_new_tokens": null,
+        "seed": null,
+        "stop_tokens": null,
+        "temperature": 0,
+        "top_k": null,
+        "min_p": null,
+        "top_p": null,
+        "truncate_prompt": null,
+        "cache_implementation": null,
+        "response_format": null
+      },
+      "system_prompt": null,
+      "cache_dir": "~/.cache/huggingface/lighteval",
+      "model_definition_file_path": "evaluation/lighteval_ext/custom_model/memory_framework_model.py"
+    },
+    "model_name": "openai/gpt-5.4_fc"
+  },
+  "results": {
+    "rumba|0": {
+      "f1": 0.4075159421192188,
+      "f1_stderr": 0.008954053721696952,
+      "llm-judge-accuracy": 0.8399222294232016,
+      "llm-judge-accuracy_stderr": 0.009337763376011431
+    },
+    "all": {
+      "f1": 0.4075159421192188,
+      "f1_stderr": 0.008954053721696952,
+      "llm-judge-accuracy": 0.8399222294232016,
+      "llm-judge-accuracy_stderr": 0.009337763376011431
+    }
+  },
+  "versions": {},
+  "config_tasks": {
+    "rumba|0": {
+      "name": "rumba",
+      "prompt_function": "memorybench_prompt",
+      "hf_repo": "<n/a>",
+      "hf_subset": "en",
+      "metrics": [
+        {
+          "metric_name": "f1",
+          "higher_is_better": true,
+          "category": "GENERATIVE",
+          "sample_level_fn": "F1_score(aggregation_function=max, normalize_gold=None, normalize_pred=None, strip_strings=False)",
+          "corpus_level_fn": "mean",
+          "batched_compute": false
+        },
+        {
+          "metric_name": "llm-judge-accuracy",
+          "higher_is_better": true,
+          "category": "GENERATIVE",
+          "sample_level_fn": "JudgeLLMRUMBA(short_judge_name=rumba-judge, judge=Model: deepseek/deepseek-r1, Judge Backend: openai, URL: https://openrouter.ai/api/v1)",
+          "corpus_level_fn": "mean",
+          "batched_compute": false
+        }
+      ],
+      "solver": null,
+      "scorer": null,
+      "sample_fields": null,
+      "sample_to_fewshot": null,
+      "filter": null,
+      "hf_revision": null,
+      "hf_filter": null,
+      "hf_avail_splits": [
+        "test"
+      ],
+      "evaluation_splits": [
+        "test"
+      ],
+      "few_shots_split": null,
+      "few_shots_select": null,
+      "generation_size": null,
+      "generation_grammar": null,
+      "stop_sequence": [
+        "\n"
+      ],
+      "num_samples": null,
+      "original_num_docs": -1,
+      "effective_num_docs": -1,
+      "must_remove_duplicate_docs": false,
+      "num_fewshots": 0,
+      "version": 0,
+      "full_name": "rumba|0"
+    }
+  },
+  "summary_tasks": {
+    "rumba|0": {
+      "hashes": {
+        "hash_examples": "071cc520801c9fd9",
+        "hash_full_prompts": "ef46db3751d8e999",
+        "hash_input_tokens": "56e9d38fab24cef1",
+        "hash_cont_tokens": "56e9d38fab24cef1"
+      },
+      "truncated": 0,
+      "non_truncated": 0,
+      "padded": 0,
+      "non_padded": 0
+    }
+  },
+  "summary_general": {
+    "hashes": {
+      "hash_examples": "ffddc95b3d158645",
+      "hash_full_prompts": "c166e5d20ad58f4e",
+      "hash_input_tokens": "e0f6ecd08878e1d4",
+      "hash_cont_tokens": "e0f6ecd08878e1d4"
+    },
+    "truncated": 0,
+    "non_truncated": 0,
+    "padded": 0,
+    "non_padded": 0
+  }
+}
