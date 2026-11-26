@@ -303,21 +303,23 @@ See the existing implementations in the `services/` directory for examples. Depe
 
 ## RUMBA Experiment Results
 
-| **Agent/RAG-like**                                      | **ru** (POLUX judge) | **en (Deepseek-R1 judge)** |
-| -------------------------------------------------- | -------------------- | -------------------------- |
-| memos (FRIDA \| Qwen-Embedding-0.6B)                     | 0.668179             | 0.699935                   |
-| mem0                                               | 0.532080             | 0.541154                   |
-| mem0g (atemporal)                                  | 0.349320             | 0.352560                   |
-| graphiti - opensource zep (FRIDA \| Qwen-Embedding-0.6B) | 0.427090             | 0.451069                   |
-| simple RAG (FRIDA \| Qwen-Embedding-0.6B)                | 0.688918             | 0.654569                   |
-| cortex (FRIDA \| Qwen-Embedding-0.6B)                    | 0.682437             | 0.558004                   |
-|                                                    |                      |                            |
-| **Full context**                                       |                      |                            |
-| gpt4.1-mini (1M)                               | 0.600778             | 0.629294                   |
-| gemini-3.1-flash-lite (1M)                     | 0.70058              | 0.690862                   |
-| llama-4-maverick* (1M)                         | 0.483474             | 0.508101                   |
-| minimax/minimax-01 (1M)                        | 0.567077             | 0.574206                   |
-| x-ai/grok-4.1-fast (2M)                        | 0.762152             | 0.795852                   |
+| **Agent/RAG-like**                                    | **ru** (POLUX judge) | **en (Deepseek-R1 judge)** |
+| ----------------------------------------------------- | -------------------- | ------------------------- |
+| mem0g (atemporal)                                     | 0.3493               | 0.3526                    |
+| graphiti (open-source zep) (FRIDA \| Qwen3-Embedding-0.6B) | 0.4271            | 0.4511                    |
+| mem0                                                  | 0.5321               | 0.5412                    |
+| cortex (FRIDA \| Qwen3-Embedding-0.6B)                | 0.6824               | 0.5580                    |
+| simple RAG (FRIDA \| Qwen3-Embedding-0.6B)            | 0.6889               | 0.6546                    |
+| memOS (FRIDA \| Qwen3-Embedding-0.6B)                 | 0.6682               | 0.6999                    |
+|                                                       |                      |                           |
+| **Full context**                                      |                      |                           |
+| llama-4-maverick (1M)                                 | 0.4835               | 0.5081                    |
+| minimax/minimax-01 (1M)                                | 0.5671               | 0.5742                    |
+| gpt4.1-mini (1M)                                       | 0.6008               | 0.6293                    |
+| gemini-3.1-flash-lite (1M)                             | 0.7006               | 0.6909                    |
+| x-ai/grok-4.1-fast (2M)                                | 0.7622               | 0.7959                    |
+| claude-sonnet-4.6 (1M)                                 | 0.7861               | 0.8198                    |
+| gpt-5.4 (1.05M)                                        | 0.8360               | 0.8399                    |
 
 ## Citation
 
